@@ -1,0 +1,6 @@
+{
+  "name": "DK Hive Blueprint",
+  "description": "Production-ready AI-powered E-Commerce System Architecture and Interactive Engineering Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
